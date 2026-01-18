@@ -1,0 +1,23 @@
+{
+  "name": "prompt-comparer",
+  "version": "1.0.0",
+  "description": "A tool for comparing and analyzing AI prompts with visual diffs and AI-powered analysis",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "prompt",
+    "comparison",
+    "ai",
+    "claude",
+    "diff",
+    "prompt-engineering"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
